@@ -13,5 +13,6 @@
   "properties": {
     "hasConfig": false,
     "hasSettingPage": false
-  }
+  },
+  "dependency": "jimu-arcgis"
 }
