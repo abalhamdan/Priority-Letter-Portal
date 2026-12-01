@@ -82,9 +82,7 @@
         "0": {
           "type": "WIDGET",
           "widgetId": "widget_2",
-          "setting": {
-            "heightMode": "fit"
-          },
+          "setting": {"heightMode":"fit","autoProps":{"height":"AUTO"}},
           "bbox": {
             "left": 0,
             "width": 12,
@@ -235,9 +233,7 @@
         "0": {
           "type": "WIDGET",
           "widgetId": "widget_18",
-          "setting": {
-            "heightMode": "fit"
-          },
+          "setting": {"heightMode":"fit","autoProps":{"height":"AUTO"}},
           "bbox": {
             "left": 0,
             "width": 12,
@@ -279,9 +275,7 @@
         "0": {
           "type": "WIDGET",
           "widgetId": "widget_20",
-          "setting": {
-            "heightMode": "fit"
-          },
+          "setting": {"heightMode":"fit","autoProps":{"height":"AUTO"}},
           "bbox": {
             "left": 0,
             "width": 12,
